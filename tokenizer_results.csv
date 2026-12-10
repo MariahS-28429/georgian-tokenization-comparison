@@ -1,0 +1,3 @@
+Tokenizer,Average Tokens per Sentence,Average Tokens per Word,Words Split (%),Unique Tokens
+mBERT (WordPiece),66.41403162055336,3.9076162790697673,76.01744186046511,994
+XLM-R (SentencePiece),40.38241106719368,2.375988372093023,62.151162790697676,3605
